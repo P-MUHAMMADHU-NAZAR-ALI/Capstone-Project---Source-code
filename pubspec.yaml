@@ -1,0 +1,197 @@
+name: braines
+description: "A new Flutter project."
+
+# The following line prevents the package from being accidentally published to pub.dev.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev.
+
+# Version and build number for your application.
+version: 1.0.0+1
+
+# Environment setup. Ensure the Dart SDK version is compatible with Flutter.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.0.15
+  video_player: ^2.8.1
+  provider: ^6.1.0  # State management
+  google_fonts: ^6.2.1  # Custom fonts
+  shared_preferences: ^2.5.2  # Persistent storage
+  http: ^1.3.0  # Networking
+  flutter_svg: ^2.0.10  # SVG image support
+  # Add commonly used Flutter packages.
+  cupertino_icons: ^1.0.8
+  google_sign_in: ^6.1.0 # For Google Sign-In functionality.
+  image_picker: ^1.1.2
+  flutter_drawing_board: ^0.9.5
+  hand_signature: ^3.0.3
+  file_picker: ^9.0.1
+  just_audio: ^0.9.46
+  audio_video_progress_bar: ^2.0.0
+  chewie: ^1.4.0
+  youtube_player_flutter: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+
+  # Recommended lint rules for good coding practices.
+  flutter_lints: ^5.0.0
+
+flutter:
+  # Material Icons are included in your application.
+  uses-material-design: true
+
+  # Assets configuration for images.
+  assets:
+    - assets/main/Background.png
+    - assets/main/Welcome_back.png
+    - assets/main_page_app/high_banner.jpg
+    - assets/main_page_app/medium_banner.jpg
+    - assets/main_page_app/low_banner.jpg
+    - assets/main_page_app/high_to_mod/yoga.jpg
+    - assets/main_page_app/high_to_mod/scribbling thoughts.jpg
+    - assets/main_page_app/high_to_mod/breathing exercise.jpg
+    - assets/main_page_app/mod_to_peace/Art therapy.png
+    - assets/main_page_app/mod_to_peace/Laugh therapy.png
+    - assets/main_page_app/mod_to_peace/Struggle to strength.png
+    - assets/main_page_app/mod_to_peace/Music therapy.jpg
+    - assets/main_page_app/peace_to_stable/spot the difference.jpg
+    - assets/main_page_app/peace_to_stable/Social interaction.jpg
+    - assets/main_page_app/peace_to_stable/puzzle solving.jpg
+    - assets/breathing_exercise/logo.png
+    - assets/spot_the_difference/rocket.png
+    - assets/spot_the_difference/thinking_emoji.png
+    - assets/spot_the_difference/vegetables.jpg
+    - assets/spot_the_difference/potato.jpg
+    - assets/spot_the_difference/beans.jpg
+    - assets/spot_the_difference/carrot.jpg
+    - assets/spot_the_difference/onion.jpg
+    - assets/spot_the_difference/winning.mp4
+    - assets/spot_the_difference/fruits.jpg
+    - assets/spot_the_difference/apple.jpg
+    - assets/spot_the_difference/orange.jpg
+    - assets/spot_the_difference/strawberry.jpg
+    - assets/spot_the_difference/pomegranate.jpg
+    - assets/spot_the_difference/sports.jpg
+    - assets/spot_the_difference/cricket.jpg
+    - assets/spot_the_difference/football.jpg
+    - assets/spot_the_difference/kabaddi.jpg
+    - assets/spot_the_difference/basketball.jpg
+    - assets/spot_the_difference/ladiesfinger.jpeg
+    - assets/spot_the_difference/cabbage.jpeg
+    - assets/spot_the_difference/beetroot.jpeg
+    - assets/spot_the_difference/watermelon.jpeg
+    - assets/spot_the_difference/banana.jpeg
+    - assets/spot_the_difference/mango.jpeg
+    - assets/spot_the_difference/tennis.jpeg
+    - assets/spot_the_difference/volleyball.jpeg
+    - assets/spot_the_difference/skating.jpeg
+    - assets/spot_the_difference/swimming.jpeg
+    - assets/spot_the_difference/cherry.jpeg
+    - assets/spot_the_difference/eggplant.jpeg
+    - assets/puzzle_solving/back.jpg
+    - assets/puzzle_solving/activity1.jpg
+    - assets/puzzle_solving/game1.jpg
+    - assets/puzzle_solving/game2.jpg
+    - assets/puzzle_solving/game3.jpg
+    - assets/puzzle_solving/game4.jpg
+    - assets/puzzle_solving/game5.jpg
+    - assets/puzzle_solving/game1_part1.jpg
+    - assets/puzzle_solving/game1_part2.jpg
+    - assets/puzzle_solving/game1_part3.jpg
+    - assets/puzzle_solving/game1_part4.jpg
+    - assets/puzzle_solving/game2_part1.jpg
+    - assets/puzzle_solving/game2_part2.jpg
+    - assets/puzzle_solving/game2_part3.jpg
+    - assets/puzzle_solving/game2_part4.jpg
+    - assets/puzzle_solving/game3_part1.jpg
+    - assets/puzzle_solving/game3_part2.jpg
+    - assets/puzzle_solving/game3_part3.jpg
+    - assets/puzzle_solving/game3_part4.jpg
+    - assets/puzzle_solving/game4_part1.jpg
+    - assets/puzzle_solving/game4_part2.jpg
+    - assets/puzzle_solving/game4_part3.jpg
+    - assets/puzzle_solving/game4_part4.jpg
+    - assets/puzzle_solving/game5_part1.jpg
+    - assets/puzzle_solving/game5_part2.jpg
+    - assets/puzzle_solving/game5_part3.jpg
+    - assets/puzzle_solving/game5_part4.jpg
+    - assets/scribbling_thoughts/notes.jpg
+    - assets/social_interaction/Background.png
+    - assets/social_interaction/socio.png
+    - assets/social_interaction/story.png
+    - assets/social_interaction/rabbit.png
+    - assets/social_interaction/sleep.png
+    - assets/social_interaction/monkey.png
+    - assets/social_interaction/crane.png
+    - assets/social_interaction/fruits.jpeg
+    - assets/social_interaction/fox.png
+    - assets/social_interaction/bedsheet.png
+    - assets/social_interaction/brushing.png
+    - assets/social_interaction/handwash.png
+    - assets/social_interaction/dishwash.png
+    - assets/social_interaction/never.png
+    - assets/social_interaction/crow.jpg
+    - assets/social_interaction/lionandmouse.jpg
+    - assets/social_interaction/duck.jpg
+    - assets/social_interaction/bean.png
+    - assets/social_interaction/wolf.png
+    - assets/social_interaction/goldenegg.png
+    - assets/yoga/yoga.png
+    - assets/yoga/yoga1.jpg
+    - assets/yoga/yoga2.jpg
+    - assets/yoga/yoga3.jpg
+    - assets/yoga/yoga4.jpg
+    - assets/yoga/yoga5.jpg
+    - assets/yoga/yoga7.png
+    - assets/yoga/yoga8.png
+    - assets/yoga/yoga9.png
+    - assets/yoga/yoga10.png
+    - assets/yoga/yoga11.png
+    - assets/yoga/yoga12.png
+    - assets/yoga/yoga13.png
+    - assets/yoga/yoga14.png
+    - assets/yoga/yoga15.png
+    - assets/yoga/yoga16.png
+    - assets/yoga/yoga17.png
+    - assets/yoga/Background.png
+    - assets/art_therapy/art_therapy_logo.png
+    - assets/music_therapy/fonts/Times New Roman.ttf
+    - assets/music_therapy/songs/song1.mp3
+    - assets/music_therapy/songs/song2.mp3
+    - assets/music_therapy/songs/song3.mp3
+    - assets/struggle_to_strength/favourite_person.png
+    - assets/struggle_to_strength/you.png
+    - assets/struggle_to_strength/places.jpg
+    - assets/laughter_theropy/Background.png
+    - assets/laughter_theropy/logo.jpg
+    - assets/laughter_theropy/funny_logo.png
+    - assets/laughter_theropy/cartoon_logo.png
+    - assets/laughter_theropy/tom_jer_logo.png
+    - assets/laughter_theropy/oggy_logo.png
+    - assets/laughter_theropy/funny1.png
+    - assets/laughter_theropy/funny2.png
+    - assets/laughter_theropy/oggy_logo.png
+    - assets/laughter_theropy/video/cartoons/video1.mp4
+    - assets/laughter_theropy/video/cartoons/video2.mp4
+    - assets/laughter_theropy/video/cartoons/video3.mp4
+    - assets/laughter_theropy/video/cartoons/video4.mp4
+    - assets/laughter_theropy/video/cartoons/video5.mp4
+    - assets/laughter_theropy/video/funny_videos/video1.mp4
+    - assets/laughter_theropy/video/funny_videos/video2.mp4
+    - assets/laughter_theropy/video/funny_videos/video3.mp4
+    - assets/laughter_theropy/video/funny_videos/video4.mp4
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/breathing_exercise/fonts/Poppins-Regular.ttf
+    - family: Lobster
+      fonts:
+        - asset: assets/puzzle_solving/fonts/Lobster-Regular.ttf
+

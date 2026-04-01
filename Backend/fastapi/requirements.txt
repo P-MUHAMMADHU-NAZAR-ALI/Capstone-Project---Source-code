@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-dotenv
+passlib[bcrypt]  # For password hashing
+pyjwt  # For JWT authentication
+psycopg2  # PostgreSQL database driver
